@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FitGuide | Fitness Care</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">FIT<span>GUIDE</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#workouts">Workouts</a></li>
+                <li><a href="#guide">Exercise Guide</a></li>
+                <li><a href="#timer">Timer</a></li>
+                <li><a href="#nutrition">Food Guide</a></li>
+            </ul>
+
+            <a href="#workouts" class="nav-button">
+                Get Started
+            </a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <p class="subtitle">YOUR FITNESS JOURNEY STARTS HERE</p>
+
+            <h1>
+                BUILD A BETTER
+                <span>YOU.</span>
+            </h1>
+
+            <p>
+                Stay active, eat healthy, and take care of your body.
+                FitGuide helps you find the right exercises and
+                workout routines based on your fitness level.
+            </p>
+
+            <a href="#workouts" class="main-button">
+                Explore Workouts
+            </a>
+        </div>
+
+    </section>
+
+    <section class="about">
+
+        <h2>WELCOME TO <span>FITGUIDE</span></h2>
+
+        <p>
+            FitGuide is a simple fitness care website that helps
+            people maintain a healthy lifestyle through proper
+            exercise, workout routines, and healthy food choices.
+        </p>
+
+        <div class="about-cards">
+
+            <div class="about-card">
+                <h3>01</h3>
+                <h4>Stay Active</h4>
+                <p>Discover exercises that keep your body moving.</p>
+            </div>
+
+            <div class="about-card">
+                <h3>02</h3>
+                <h4>Eat Healthy</h4>
+                <p>Learn about proper food choices and nutrition.</p>
+            </div>
+
+            <div class="about-card">
+                <h3>03</h3>
+                <h4>Be Consistent</h4>
+                <p>Build healthy habits through regular exercise.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="workout-section" id="workouts">
+
+        <div class="section-heading">
+            <p class="subtitle">FIND YOUR ROUTINE</p>
+            <h2>WORKOUT <span>RECOMMENDATION</span></h2>
+            <p>
+                Choose your fitness level and preferred workout
+                location to receive an exercise recommendation.
+            </p>
+        </div>
+
+        <div class="recommend-box">
+
+            <div class="form-group">
+                <label for="level">Fitness Level</label>
+
+                <select id="level">
+                    <option value="Beginner">Beginner</option>
+                    <option value="Intermediate">Intermediate</option>
+                    <option value="Advanced">Advanced</option>
+                    <option value="Expert">Expert</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="location">Workout Location</label>
+
+                <select id="location">
+                    <option value="Home">Home Workout</option>
+                    <option value="Gym">Gym Workout</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="target">Target Body Part</label>
+
+                <select id="target">
+                    <option value="Full Body">Full Body</option>
+                    <option value="Arms">Arms</option>
+                    <option value="Chest">Chest</option>
+                    <option value="Legs">Legs</option>
+                    <option value="Abs">Abs</option>
+                    <option value="Back">Back</option>
+                    <option value="Cardio">Cardio</option>
+                </select>
+            </div>
+
+            <button id="recommendBtn" class="main-button">
+                Recommend Exercise
+            </button>
+
+        </div>
+
+        <div id="recommendationResult" class="result-box">
+
+            <h3>Your Workout Recommendation</h3>
+
+            <p>
+                Select your fitness preferences and click
+                the recommendation button to see your workout.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="guide-section" id="guide">
+
+        <div class="section-heading">
+            <p class="subtitle">WORKOUT KNOWLEDGE</p>
+
+            <h2>EXERCISE <span>GUIDE</span></h2>
+
+            <p>
+                Learn about different types of exercises and
+                their benefits.
+            </p>
+        </div>
+
+        <div class="exercise-grid">
+
+            <div class="exercise-card">
+                <h3>01. Jumping Jacks</h3>
+                <p>
+                    A cardio exercise that improves heart health
+                    and warms up the entire body.
+                </p>
+                <span>Cardio</span>
+            </div>
+
+            <div class="exercise-card">
+                <h3>02. Push-ups</h3>
+                <p>
+                    Strengthens the chest, shoulders, and arm muscles.
+                </p>
+                <span>Strength</span>
+            </div>
+
+            <div class="exercise-card">
+                <h3>03. Squats</h3>
+                <p>
+                    Helps strengthen the legs, thighs, and glutes.
+                </p>
+                <span>Lower Body</span>
+            </div>
+
+            <div class="exercise-card">
+                <h3>04. Plank</h3>
+                <p>
+                    Improves core strength and helps build
+                    abdominal stability.
+                </p>
+                <span>Core</span>
+            </div>
+
+            <div class="exercise-card">
+                <h3>05. Lunges</h3>
+                <p>
+                    Builds leg strength and improves body balance.
+                </p>
+                <span>Legs</span>
+            </div>
+
+            <div class="exercise-card">
+                <h3>06. Pull-ups</h3>
+                <p>
+                    Develops upper body strength, especially
+                    the back and arms.
+                </p>
+                <span>Upper Body</span>
+            </div>
+
+            <div class="exercise-card">
+                <h3>07. Cycling</h3>
+                <p>
+                    Improves endurance and strengthens
+                    the lower body.
+                </p>
+                <span>Cardio</span>
+            </div>
+
+            <div class="exercise-card">
+                <h3>08. Glute Bridge</h3>
+                <p>
+                    Strengthens the glutes and supports
+                    the lower body.
+                </p>
+                <span>Lower Body</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="timer-section" id="timer">
+
+        <div class="section-heading">
+            <p class="subtitle">MANAGE YOUR TIME</p>
+
+            <h2>WORKOUT <span>TIMER</span></h2>
+
+            <p>
+                Set your preferred workout duration
+                and track your exercise time.
+            </p>
+        </div>
+
+        <div class="timer-box">
+
+            <h3>Set Workout Duration</h3>
+
+            <div class="timer-input">
+                <input
+                    type="number"
+                    id="minutes"
+                    min="1"
+                    max="180"
+                    value="30"
+                >
+
+                <span>MINUTES</span>
+            </div>
+
+            <h1 id="timerDisplay">30:00</h1>
+
+            <div class="timer-buttons">
+
+                <button id="startTimer" class="main-button">
+                    Start
+                </button>
+
+                <button id="pauseTimer" class="secondary-button">
+                    Pause
+                </button>
+
+                <button id="resetTimer" class="secondary-button">
+                    Reset
+                </button>
+
+            </div>
+
+            <p id="timerMessage">
+                Ready for your workout?
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="nutrition-section" id="nutrition">
+
+        <div class="section-heading">
+
+            <p class="subtitle">HEALTHY BODY, HEALTHY LIFE</p>
+
+            <h2>PROPER <span>FOOD GUIDE</span></h2>
+
+            <p>
+                Eating healthy food helps provide energy
+                and supports muscle recovery.
+            </p>
+
+        </div>
+
+        <div class="food-grid">
+
+            <div class="food-card">
+                <div class="food-icon">🍳</div>
+                <h3>Breakfast</h3>
+                <p>
+                    Eggs, oatmeal, banana, whole-grain bread,
+                    and milk.
+                </p>
+                <span>Start your day with energy.</span>
+            </div>
+
+            <div class="food-card">
+                <div class="food-icon">🥗</div>
+                <h3>Lunch</h3>
+                <p>
+                    Rice, grilled chicken, vegetables,
+                    fish, and fruits.
+                </p>
+                <span>Eat a balanced meal.</span>
+            </div>
+
+            <div class="food-card">
+                <div class="food-icon">🍲</div>
+                <h3>Dinner</h3>
+                <p>
+                    Fish, vegetables, sweet potatoes,
+                    rice, and lean meat.
+                </p>
+                <span>Support your body's recovery.</span>
+            </div>
+
+            <div class="food-card">
+                <div class="food-icon">🍎</div>
+                <h3>Healthy Snacks</h3>
+                <p>
+                    Apples, nuts, yogurt, bananas,
+                    and peanut butter.
+                </p>
+                <span>Choose nutritious snacks.</span>
+            </div>
+
+        </div>
+
+        <div class="nutrition-tip">
+
+            <h3>FITNESS TIP</h3>
+
+            <p>
+                Drink enough water throughout the day.
+                Eat balanced meals containing carbohydrates,
+                protein, healthy fats, fruits, and vegetables.
+                Avoid skipping meals and maintain proper nutrition.
+            </p>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <h2 class="logo">FIT<span>GUIDE</span></h2>
+
+        <p>
+            Your fitness journey starts with one step.
+        </p>
+
+        <p>
+            WEBSITE DEVEOPMENT TEAM.<br>
+            John Cymon Alejo<br>
+            Gabriel James Briones<br>
+            Fritz Cabral<br>
+            Jayric Reiven Lapig
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

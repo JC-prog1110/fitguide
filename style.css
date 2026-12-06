@@ -1,0 +1,525 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #101410;
+    color: white;
+    line-height: 1.6;
+}
+
+:root {
+    --green: #9be564;
+    --dark: #101410;
+    --card: #1a211a;
+    --gray: #b5bdb3;
+}
+
+/* NAVIGATION BAR */
+header {
+    background: #151c15;
+    padding: 18px 7%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #293329;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo span {
+    color: var(--green);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--green);
+}
+
+.nav-button {
+    text-decoration: none;
+    background: var(--green);
+    color: #101410;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.hero {
+    min-height: 550px;
+    padding: 100px 10%;
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(10, 15, 10, 0.95),
+            rgba(10, 15, 10, 0.55)
+        ),
+        url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1600")
+        center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.subtitle {
+    color: var(--green);
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--green);
+}
+
+.hero-content p:not(.subtitle) {
+    color: #d0d8ce;
+    margin-bottom: 30px;
+}
+
+.main-button {
+    display: inline-block;
+    background: var(--green);
+    color: #101410;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.secondary-button {
+    background: #303b30;
+    color: white;
+    border: 1px solid #485548;
+    padding: 12px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.secondary-button:hover {
+    background: var(--green);
+    color: #101410;
+}
+
+/* ABOUT SECTION */
+.about {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.about h2 span,
+.section-heading h2 span {
+    color: var(--green);
+}
+
+.about > p {
+    max-width: 700px;
+    margin: auto;
+    color: var(--gray);
+}
+
+.about-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.about-card {
+    background: var(--card);
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #2a362a;
+}
+
+.about-card h3 {
+    color: var(--green);
+    font-size: 30px;
+}
+
+.about-card h4 {
+    margin: 10px 0;
+}
+
+.about-card p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.section-heading > p:last-child {
+    color: var(--gray);
+}
+
+.workout-section {
+    padding: 80px 10%;
+    background: #151c15;
+}
+
+.recommend-box {
+    background: var(--card);
+    border: 1px solid #303d30;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 850px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    background: #101410;
+    color: white;
+    border: 1px solid #425142;
+    border-radius: 5px;
+}
+
+.recommend-box button {
+    grid-column: 1 / -1;
+}
+
+.result-box {
+    background: #202b20;
+    border-left: 4px solid var(--green);
+    max-width: 850px;
+    margin: 30px auto 0;
+    padding: 25px;
+    border-radius: 7px;
+    min-height: 120px;
+}
+
+.result-box h3 {
+    color: var(--green);
+    margin-bottom: 12px;
+}
+
+.result-box p {
+    color: #d0d8ce;
+    margin-bottom: 8px;
+}
+
+.result-box ul {
+    margin: 10px 0 10px 22px;
+}
+
+.result-box li {
+    margin-bottom: 7px;
+}
+
+.guide-section {
+    padding: 80px 10%;
+}
+
+.exercise-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.exercise-card {
+    background: var(--card);
+    border: 1px solid #303d30;
+    border-radius: 10px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.exercise-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--green);
+}
+
+.exercise-card h3 {
+    color: var(--green);
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+.exercise-card p {
+    color: var(--gray);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.exercise-card span {
+    color: var(--green);
+    background: #293829;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.timer-section {
+    padding: 80px 10%;
+    background: #151c15;
+}
+
+.timer-box {
+    max-width: 500px;
+    background: var(--card);
+    border: 1px solid #303d30;
+    border-radius: 12px;
+    margin: auto;
+    padding: 40px;
+    text-align: center;
+}
+
+.timer-input {
+    margin: 20px 0;
+}
+
+.timer-input input {
+    width: 90px;
+    padding: 12px;
+    font-size: 18px;
+    text-align: center;
+    background: #101410;
+    color: white;
+    border: 1px solid #506050;
+    border-radius: 5px;
+}
+
+.timer-input span {
+    color: var(--green);
+    font-size: 13px;
+    margin-left: 5px;
+}
+
+#timerDisplay {
+    font-size: 65px;
+    color: var(--green);
+    margin: 20px 0;
+}
+
+.timer-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#timerMessage {
+    margin-top: 20px;
+    color: var(--gray);
+}
+
+.nutrition-section {
+    padding: 80px 10%;
+}
+
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.food-card {
+    background: var(--card);
+    border: 1px solid #303d30;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    border-color: var(--green);
+    transform: translateY(-5px);
+}
+
+.food-icon {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.food-card h3 {
+    color: var(--green);
+    margin-bottom: 12px;
+}
+
+.food-card p {
+    color: var(--gray);
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.food-card span {
+    font-size: 12px;
+    color: var(--green);
+}
+
+.nutrition-tip {
+    margin-top: 40px;
+    background: #202b20;
+    padding: 25px;
+    border-left: 4px solid var(--green);
+    border-radius: 7px;
+}
+
+.nutrition-tip h3 {
+    color: var(--green);
+    margin-bottom: 10px;
+}
+
+.nutrition-tip p {
+    color: var(--gray);
+}
+
+/* FOOTER */
+footer {
+    background: #151c15;
+    padding: 40px 10%;
+    text-align: center;
+    border-top: 1px solid #303d30;
+}
+
+footer p {
+    color: var(--gray);
+    margin-top: 10px;
+}
+
+.copyright {
+    font-size: 13px;
+    margin-top: 25px;
+}
+
+@media (max-width: 900px) {
+
+    .navbar {
+        justify-content: center;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .exercise-grid,
+    .food-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .recommend-box {
+        grid-template-columns: 1fr;
+    }
+
+    .recommend-box button {
+        grid-column: auto;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+}
+
+@media (max-width: 550px) {
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 80px 7%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .exercise-grid,
+    .food-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .timer-box {
+        padding: 25px 15px;
+    }
+
+    #timerDisplay {
+        font-size: 50px;
+    }
+}
